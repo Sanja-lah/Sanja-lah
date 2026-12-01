@@ -1,16 +1,23 @@
-## Hi there 👋
+# About me
 
-<!--
-**Sanja-lah/Sanja-lah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a junior frontend developer based in Sweden. I studied organization and management and later completed a program in frontend JavaScript development.
 
-Here are some ideas to get you started:
+Before moving into frontend development, I worked in banking and finance for over ten years.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building responsive websites and improving my skills through practical projects.
+
+## Technologies
+
+- HTML and CSS
+- JavaScript and TypeScript
+- React and Vite
+- WordPress, PHP and REST API
+- Git and GitHub
+
+## Featured projects
+
+**AK Sweet Cake**
+
+A responsive cake ordering website built with React, TypeScript and WordPress as a headless CMS. I developed the frontend and a custom WordPress plugin to handle orders and contact messages.
+
+The project is hosted on Hostinger. Demo access and source code are available to recruiters upon request.
